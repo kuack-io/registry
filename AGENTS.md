@@ -1,6 +1,6 @@
 # Kuack Registry
 
-Go 1.25 stateless microservice that resolves OCI container images, extracts WASM artifacts, and caches metadata and blobs in Redis for `kuack-node` and `kuack-agent`.
+Go 1.27 stateless microservice that resolves OCI container images, extracts WASM artifacts, and caches metadata and blobs in Redis for `kuack-node` and `kuack-agent`.
 
 ## Architecture and Key Paths
 
